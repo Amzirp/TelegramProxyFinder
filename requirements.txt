@@ -1,0 +1,2 @@
+﻿requests>=2.31.0
+# tkinter, asyncio, socket, threading, json, urllib, concurrent.futures — стандартная библиотека Python
